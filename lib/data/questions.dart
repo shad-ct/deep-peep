@@ -13,9 +13,8 @@ import 'questions_ml.dart';
 //  taboo, nostalgia, imagination, gratitude, void_vibe
 
 final Map<Category, List<String>> _rawData = {
-
   // ── 1. THE ALGORITHM (Digital footprint, social media, online persona) ──
-  Category.algorithm:[
+  Category.algorithm: [
     "What is the most dishonest thing about your online persona?",
     "If your phone's screen time was visible to your crush, how bad is the damage?",
     "Which app would ruin your reputation if your full history was leaked?",
@@ -23,7 +22,7 @@ final Map<Category, List<String>> _rawData = {
     "Have you ever typed something painfully honest, then deleted it?",
     "Who do you orbit on social media without ever interacting?",
     "If your notes app was read aloud right now, what's the worst line?",
-    "If an algorithm assigned your career based on your watch history, what job do you get?",
+    "If an algorithm assigned your career based otn your watch history, what job do you get?",
     "Have you ever staged a post to make one specific person see it?",
     "What version of you only exists in DMs?",
     "If you deleted all social media forever tomorrow, what actually changes in your life?",
@@ -39,11 +38,11 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 2. THE MIRROR (Self-reflection, identity, personal growth) ──
-  Category.mirror:[
+  Category.mirror: [
     "Which version of yourself do you dislike the most?",
     "What is a lie you tell yourself every single day?",
     "If you met your 10-year-old self, would they be proud of who you became?",
-    "What is your most toxic trait that you are fully aware of but refuse to fix?",
+    "What habit would you like to improve, and what small first step could help?",
     "When was the last time you cried, and was it for a 'valid' reason?",
     "Do you genuinely love yourself, or do you just tolerate yourself?",
     "Are you the protagonist or a side character in your own life right now?",
@@ -54,7 +53,7 @@ final Map<Category, List<String>> _rawData = {
     "If you could write a letter to your younger self, what is the first line?",
     "What is a daily habit that is slowly destroying you?",
     "Do you actually trust your own judgment?",
-    "What part of your current personality is just a trauma response?",
+    "What is one way you have changed for the better in the past year?",
     "Who are you when absolutely no one is watching?",
     "What is a dream you quietly let die?",
     "How do you define 'freedom' for yourself?",
@@ -63,22 +62,22 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 3. THE CONFESSION BOOTH (Secrets, guilt, hidden truths) ──
-  Category.confession:[
+  Category.confession: [
     "What is something you've practiced saying in the mirror but never actually said to the person?",
     "Have you ever taken credit for something you didn't do?",
     "Is there someone alive right now who deserves an apology from you?",
-    "What is something you've done that, if it came out, would completely change how people see you?",
+    "What is a small misunderstanding you wish you had cleared up sooner?",
     "Have you ever stayed quiet when speaking up was clearly the right thing to do?",
     "What is a compliment you've been dying to give someone in this room but haven't?",
     "Have you ever lied about liking something just to fit in?",
     "What is the most embarrassing thing you've googled in the last 6 months?",
-    "Is there a friendship you quietly let die because you were simply too lazy to maintain it?",
-    "Have you ever taken something that wasn't yours and never returned it?",
+    "What is a kind message you have meant to send but kept putting off?",
+    "What is something you borrowed and should remember to return?",
     "What is a deep fear you've never said out loud until right now?",
-    "Have you ever betrayed someone's trust and gotten completely away with it?",
+    "When have you had to rebuild trust with someone, even in a small way?",
     "What is something you've pretended to understand for years but genuinely never did?",
-    "Have you ever read someone's diary, journal, or private messages?",
-    "What is the worst thing you've thought about a total stranger in public?",
+    "Have you ever peeked at a surprise before it was ready? What happened?",
+    "What is a funny first impression you had of someone here?",
     "Have you ever faked being sick specifically to avoid a person — not a situation?",
     "What is a secret talent or skill you're entirely embarrassed to admit you have?",
     "What is the nicest thing anyone has ever done for you that you never thanked them for?",
@@ -87,13 +86,13 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 4. THE COURTROOM (Moral dilemmas, hard ethical calls) ──
-  Category.courtroom:[
-    "You find out your best friend's partner is cheating. Do you tell them?",
+  Category.courtroom: [
+    "A friend asks for your honest opinion about a choice they made. How do you respond kindly?",
     "You witness someone shoplifting baby formula from a supermarket chain. Do you report it?",
     "You can save a stranger's life, but your most embarrassing moment gets broadcast to everyone you know. Do it?",
     "You get refunded twice for the same expensive order. Do you keep the money?",
-    "You can prevent a crime by getting someone arrested before they commit it. Do you do it?",
-    "Your company is doing something slightly illegal but your entire team's jobs depend on it. What do you do?",
+    "Would you rather follow a rule that seems unfair or speak up and explain why?",
+    "Your group project has an uneven workload. How would you make it fair?",
     "You can lie once to save a relationship you love, or tell the truth and watch it end. Which do you choose?",
     "Your friend cheats on an exam to keep their life-changing scholarship. Do you report them?",
     "You can expose corruption but the whistleblowing destroys your family's livelihood. Do you blow it?",
@@ -101,7 +100,7 @@ final Map<Category, List<String>> _rawData = {
     "You find out your idol did something unforgivable 20 years ago. Does that erase your admiration?",
     "Is it ever genuinely okay to lie to protect someone from a truth they cannot handle?",
     "Would you rather guarantee a mediocre, safe life or take a high-risk shot at something extraordinary?",
-    "If you could steal from a billionaire with zero consequences, is it still morally wrong?",
+    "If you found a lost item with no name on it, what would you do?",
     "A doctor tells you someone close to you has months to live but asks you not to tell them. Do you honor that?",
     "You can save 5 strangers or 1 person you love. Is the math really that simple?",
     "A homeless person asks for money and you have exactly what they need, but it's your last dollar. Do you give it?",
@@ -111,7 +110,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 5. THE CHAOS (Unhinged, absurd, chaotic fun) ──
-  Category.chaos:[
+  Category.chaos: [
     "If you had to fight a chicken every time you got in a car, would you still drive?",
     "If your personality was a natural disaster, what specific event are you?",
     "You can communicate with one species of animal forever. Which species and why is it immediately a mistake?",
@@ -119,7 +118,7 @@ final Map<Category, List<String>> _rawData = {
     "If your pet wrote a Yelp review of you, how many stars and what is the headline?",
     "You have to fight one historical figure. Who do you pick and what is your strategy?",
     "If your life had a loading screen, what percentage is it currently stuck at?",
-    "What is a completely irrational hill you will gladly die on?",
+    "What is a silly opinion you will defend with way too much confidence?",
     "If you were an NPC in an open-world game, what is your one repeated line of dialogue?",
     "If your sleep schedule was submitted as evidence in a court case, what are you convicted of?",
     "If you were a font, which font are you and who in this room is definitely Comic Sans?",
@@ -135,7 +134,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 6. THE GLITCH (Simulation, reality bending, weird beliefs) ──
-  Category.glitch:[
+  Category.glitch: [
     "What is a mainstream thing you are deeply suspicious of?",
     "If the government admitted to one massive cover-up, what would you least be surprised by?",
     "What is a conspiracy theory that, deep down, you 100% believe?",
@@ -159,7 +158,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 7. THE SPARK (Romance, dating, exes, intimacy) ──
-  Category.spark:[
+  Category.spark: [
     "Do you believe in 'soulmates', or do we just choose who to settle for?",
     "What is a 'dealbreaker' you used to have that you eventually ignored for the wrong person?",
     "Have you ever stayed in a relationship just because you didn't want to be alone?",
@@ -169,21 +168,21 @@ final Map<Category, List<String>> _rawData = {
     "Have you ever genuinely been in love with two people at the same time?",
     "Is love alone enough to sustain a relationship?",
     "If your ex wrote a book about you, what would the title be?",
-    "What is an apology from a past partner you never got but still wait for?",
+    "What makes someone easy and comfortable to talk to?",
     "Are you friends with your exes? If not, is it because you still care too much?",
     "What part of yourself did you lose in your last relationship?",
     "What is the pettiest thing you did immediately after a breakup?",
     "What is a romantic song that you physically cannot listen to anymore?",
     "Have you ever dated someone purely as a rebound?",
     "If the one who got away called you right now crying, would you answer?",
-    "Do you secretly compare your current/future partners to your ex?",
+    "What qualities make you admire someone, whether as a friend or more?",
     "What is the cringiest, most embarrassing thing you've ever done for love?",
     "Could you successfully date someone with completely opposite political views?",
     "Who won the breakup?",
   ],
 
   // ── 8. THE CREW (Friendship, loyalty, group dynamics) ──
-  Category.crew:[
+  Category.crew: [
     "Who in this room would survive the longest in a zombie apocalypse?",
     "If we were all ranked by emotional intelligence, who's top and who's bottom?",
     "Who would win in a debate? Who would lose but never admit it?",
@@ -193,13 +192,13 @@ final Map<Category, List<String>> _rawData = {
     "Who gives the absolute best advice but follows it the least?",
     "If this group was a band, who's the lead and who's the bassist everyone forgets?",
     "Who in this room do you secretly think has life more figured out than you?",
-    "Who is most likely to end up in jail? Who's most likely to be their lawyer?",
+    "Who in this group would be best at solving a tricky puzzle, and why?",
     "What is the 'elephant in the room' regarding this friend group?",
     "If we all started a cult, who would be the leader and who would be the first sacrifice?",
     "What is a secret you’ve kept from the group to protect someone’s feelings?",
-    "If you had to kill one of us to save the rest, who goes?",
+    "If your group had to organize a surprise party, who would handle each task?",
     "Who is the mom/dad of the group?",
-    "If we could switch bodies for a day, who would you want to be?",
+    "If you could borrow one person's talent here for a day, whose would you pick?",
     "If I got arrested, what would you automatically assume it was for?",
     "Who is the biggest flake when it actually comes down to making plans?",
     "If you had to be handcuffed to one of us for 24 hours, who do you pick?",
@@ -207,19 +206,19 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 9. THE ROOTS (Family, childhood, upbringing) ──
-  Category.roots:[
+  Category.roots: [
     "What is a story about your family history that you’ve never told anyone?",
     "If you could change one thing about the way you were raised, what would it be?",
-    "Do you think you turned out like your parents? Are you happy about that?",
+    "What is a family tradition or routine you enjoy?",
     "What is the hardest lesson you’ve had to learn regarding your family?",
     "If you and your siblings weren't related, do you think you would still be friends?",
-    "What is a family secret that everyone knows but actively ignores?",
+    "What is a story about your family that always makes you smile?",
     "Do you feel immense pressure to live up to family expectations?",
     "Who is the undeniable 'black sheep' of your family?",
     "Have you ever deeply resented a sibling?",
-    "What is something you wish your parents truly understood about you?",
+    "What is something you wish people close to you understood about your interests?",
     "If you could relive one family holiday from your childhood, which one would it be?",
-    "What is a toxic trait you inherited that you wish you didn't?",
+    "What is a useful habit you picked up from someone in your family?",
     "Do you plan to raise your kids the exact same way you were raised?",
     "If you could ask your ancestors one single question, what would it be?",
     "What does 'home' actually mean to you?",
@@ -227,26 +226,26 @@ final Map<Category, List<String>> _rawData = {
     "Have you ever seriously thought about cutting ties with a family member?",
     "Do you think your birth order defined your entire personality?",
     "Does your family have a 'curse' or a generational cycle you are trying to break?",
-    "What is something you've never thanked your parents for?",
+    "Who taught you something small that you still use today?",
   ],
 
   // ── 10. THE SHADOW (Fears, mortality, dark thoughts) ──
-  Category.shadow:[
+  Category.shadow: [
     "What is a fear you have that you know is completely irrational but can't stop?",
     "What does the voice in your head say when you look in the mirror?",
     "Are you more afraid of being forgotten or being remembered for the wrong thing?",
-    "If people could hear your thoughts for one day, would you end up in an asylum or jail?",
-    "Do you fear the pain of dying, or the permanence of death?",
+    "What is a harmless thought you would find funny if everyone could hear it?",
+    "What uncertainty about the future do you think about most?",
     "What is a suppressed memory that occasionally haunts you?",
     "Do you ever genuinely think you are going crazy?",
     "What do you hope is written on your tombstone versus what will actually be written?",
-    "If you died today, what 'unfinished business' would keep you here as a ghost?",
-    "Who would be the most relieved by your death?",
-    "If you could speak for 1 minute at your own funeral, what would you say?",
+    "What is something meaningful you would like to do someday?",
+    "When have you surprised yourself by being braver than expected?",
+    "If you could leave your future self a short voice note, what would you say?",
     "What song do you want playing during the closing credits of your life?",
-    "Would you want to know if you are going to heaven or hell?",
+    "What helps you feel calm when something is uncertain?",
     "If you could extend your life by taking years from a stranger, would you?",
-    "If Death offered you a game of chess for your life, would you play?",
+    "If you could ask tomorrow one question and get an honest answer, what would you ask?",
     "Do you check behind the shower curtain when you walk into a bathroom?",
     "What triggers your deep 'fight or flight' response?",
     "What is the scariest movie-level nightmare you've ever had?",
@@ -255,9 +254,9 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 11. THE BLUEPRINT (Ambitions, career, hustle, life design) ──
-  Category.blueprint:[
+  Category.blueprint: [
     "What is the life you actually want versus the one you are currently building?",
-    "If you could only be known for one thing when you die, what do you choose?",
+    "What is one thing you would like people to remember about how you treated them?",
     "What is a dream you have never told anyone because it sounds ridiculous?",
     "What is the one thing stopping you right now that isn't actually real?",
     "If success was 100% guaranteed, what would you attempt tomorrow?",
@@ -279,7 +278,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 12. THE FREQUENCY (Art, music, media, aesthetics, taste) ──
-  Category.frequency:[
+  Category.frequency: [
     "What song would play at the most embarrassing moment of your entire life?",
     "If your personality was a film genre, what genre are you?",
     "What is a piece of art, music, or film that literally rewired something in your brain?",
@@ -303,7 +302,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 13. THE RIFT (Conflict, unspoken tension, grudges) ──
-  Category.rift:[
+  Category.rift: [
     "What is an opinion you hold that would instantly start an argument in this room?",
     "Have you ever ended a close friendship without having a closing conversation?",
     "What is the absolute pettiest reason you have stayed mad at someone?",
@@ -327,17 +326,17 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 14. THE HEIST (Schemes, loopholes, breaking the rules) ──
-  Category.heist:[
-    "This group has to pull off a bank heist right now. What is everyone's specific role?",
-    "If you could hack into one system in the world with zero consequences, what do you do first?",
+  Category.heist: [
+    "Your group has one hour to plan a harmless treasure hunt. What role would everyone take?",
+    "If you could instantly learn how one everyday system works, what would you pick?",
     "What is the most clever loophole you have ever actually exploited in real life?",
     "What is a societal rule you genuinely believe should not exist?",
-    "If you could steal one priceless thing from a museum, what do you take?",
-    "What would your true crime podcast episode be titled?",
-    "If this group started an underground, highly illegal operation, what are we running?",
-    "What is something technically legal you have done that absolutely should be a crime?",
+    "If you could borrow one famous artwork for a day, which would you choose?",
+    "What would the title of a podcast about your funniest mistake be?",
+    "If your group ran a secret club, what harmless theme would it have?",
+    "What everyday rule would you rewrite to make life easier for everyone?",
     "If you had to bribe someone in a high position of power, what is your offer?",
-    "What is something you have gotten away with that you probably should be in jail for?",
+    "What is a harmless shortcut or clever trick you use often?",
     "If you could sabotage one entire industry without getting caught, which one?",
     "What is a technically true statement you have used to deliberately mislead someone?",
     "If you were a career con artist, what is your long con?",
@@ -346,12 +345,12 @@ final Map<Category, List<String>> _rawData = {
     "What is the most elaborate, insane thing you have done to avoid a single uncomfortable conversation?",
     "If you had to disappear tonight and start a new identity, where do you go and who do you become?",
     "Who in this room would you recruit first for a morally grey, high-risk operation?",
-    "If crime was legal for exactly 12 hours (The Purge) and you had to plan in advance, what is the play?",
+    "If your group had a full day with no schedule, what would your plan be?",
     "What is one thing you could easily get away with that you choose not to — and why?",
   ],
 
   // ── 15. THE ORACLE (Future predictions, time, humanity's fate) ──
-  Category.oracle:[
+  Category.oracle: [
     "What is a prediction you have about the next 10 years that most people would laugh at today?",
     "What current technology do you think will make us deeply regret the 2020s?",
     "What are we normalizing right now that future generations will study in absolute horror?",
@@ -367,7 +366,7 @@ final Map<Category, List<String>> _rawData = {
     "If you could prevent one likely future event from happening, what do you stop?",
     "If you had to bet your life savings on one event happening before 2030, what is your wager?",
     "What sci-fi invention do you think is 5 years away that nobody is paying attention to?",
-    "If you had to predict how and when humans go extinct, what is your estimate?",
+    "What is one hopeful change you think people will make in the next few decades?",
     "What current thing do you think represents the absolute peak of human civilization?",
     "Where does the story of humanity actually end?",
     "What is one thing you are quietly prepping for that other people think makes you paranoid?",
@@ -375,31 +374,31 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 16. THE TABOO (Socially unacceptable thoughts, dark psychology) ──
-  Category.taboo:[
-    "If you could commit one crime without anyone ever knowing, what would it be?",
+  Category.taboo: [
+    "What is a harmless rule you would break for a funny story?",
     "Do you truly believe that everyone, no matter what they did, deserves forgiveness?",
     "What is a harsh truth about yourself that you have never admitted to a single soul?",
     "Have you ever secretly wished something bad would happen to someone you love?",
     "If you found a wallet with \$1,000 cash and no ID, do you keep it?",
-    "Which of your friends would you realistically trust to help hide a dead body?",
+    "Which friend would you trust to keep a surprise party secret?",
     "If you could swap lives with one person you know, purely for their success, would you do it?",
     "What is an incredibly unpopular opinion you hold that would get you instantly cancelled?",
     "Have you ever stolen something of high value? What was it?",
-    "If you could cheat on your partner with zero consequences and absolutely zero guilt, would you?",
+    "What is an awkward but harmless social moment you still remember?",
     "What is the worst, most devastating thing you have ever said to someone's face?",
-    "Do you actually believe in the death penalty for certain crimes?",
-    "If you had to kill one innocent person to save 100 strangers, would you pull the trigger?",
-    "What is a massive, life-altering secret you are keeping from your parents?",
-    "Have you ever genuinely laughed or felt nothing at a funeral?",
-    "What is the most illegal thing you have witnessed and said nothing about?",
+    "Which common rule do you think people should discuss more openly?",
+    "Would you give up a small convenience to make something fairer for a group? What would it be?",
+    "What is something you have been nervous to ask your family, but would like to know?",
+    "What is a strange thing that makes you laugh at the wrong time?",
+    "What is a rule you once misunderstood as a kid?",
     "If you could emotionally manipulate one person to do anything for you, who would it be?",
-    "Do you think you are physically and mentally capable of murder under the right circumstances?",
+    "What is a silly fear you had as a child?",
     "Have you ever actively sabotaged someone else's success because you were jealous?",
     "What is a fleeting thought you've had that made you legitimately question your own sanity?",
   ],
 
   // ── 17. THE NOSTALGIA (Memories, past eras, sentimentality) ──
-  Category.nostalgia:[
+  Category.nostalgia: [
     "What is a specific smell that instantly teleports you back to your childhood?",
     "What is the best day you’ve ever had, and why can't you ever recreate it?",
     "If you could call your 18-year-old self for exactly 30 seconds, what would you say?",
@@ -423,7 +422,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 18. THE IMAGINATION (Creative world-building, bizarre hypotheticals) ──
-  Category.imagination:[
+  Category.imagination: [
     "If a zombie apocalypse started right now, what is your immediate 1-hour survival plan?",
     "If you had to eat one meal for the rest of your life, but it had to be a combination of two unrelated foods, what is it?",
     "Invent a completely new holiday. What is it called, and how do we celebrate it?",
@@ -447,7 +446,7 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 19. THE GRATITUDE (Joy, appreciation, peace, positive reflection) ──
-  Category.gratitude:[
+  Category.gratitude: [
     "Describe the last time you felt truly, profoundly at peace.",
     "What does your absolute 'perfect' day look like, from waking up to going to sleep?",
     "Write or share about a time you laughed so hard you physically couldn't breathe.",
@@ -471,14 +470,14 @@ final Map<Category, List<String>> _rawData = {
   ],
 
   // ── 20. THE VOID (Deep philosophy, 3AM thoughts, the universe) ──
-  Category.voidVibe:[
+  Category.voidVibe: [
     "Would you rather have a perfect photographic memory or the ability to selectively forget?",
     "If you had to remove one of your five senses permanently, which one do you lose?",
     "Would you rather be the smartest person in every room, or the happiest?",
     "If empathy was a limited resource and you could only spend it on 10 people, who makes the list?",
     "Would you rather live in a world with no music, or a world with no color?",
     "If language was invented tomorrow and you had to name 5 entirely new emotions, what are they?",
-    "What do you honestly think happens in the first 60 seconds after you die?",
+    "What question about the universe would you most like answered?",
     "Is a person who does evil things for good reasons more or less dangerous than someone who does evil for evil?",
     "If every human had a visible 'lifetime regret counter' hovering above their head, what changes in society?",
     "Would you rather the world knew everything about you, or you knew everything about the world?",
@@ -493,8 +492,8 @@ final Map<Category, List<String>> _rawData = {
     "What do you think is the single most significant difference between humans and every other animal?",
     "If consciousness is just electricity in the brain, does that make love just a power surge?",
   ],
-
 };
+
 class DataService {
   static List<Question> get allQuestions {
     List<Question> questions = [];
@@ -505,18 +504,21 @@ class DataService {
       final textsMl = rawDataMl[category] ?? [];
 
       for (int i = 0; i < textsEn.length; i++) {
-        questions.add(Question(
-          id: '${category.name}_$i',
-          text: textsEn[i],
-          textMl: i < textsMl.length ? textsMl[i] : null,
-          category: category,
-        ));
+        questions.add(
+          Question(
+            id: '${category.name}_$i',
+            text: textsEn[i],
+            textMl: i < textsMl.length ? textsMl[i] : null,
+            category: category,
+          ),
+        );
       }
     }
     return questions;
   }
 
   static List<Question> getQuestionsForCategory(Category category) {
-    return allQuestions.where((q) => q.category == category).toList();
+    final sources = category.sourceCategories.toSet();
+    return allQuestions.where((q) => sources.contains(q.category)).toList();
   }
 }

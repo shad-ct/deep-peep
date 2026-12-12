@@ -81,7 +81,25 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
             children: [
               const Gap(16),
               // Follow me button centered above the title
-              const Center(child: FollowMeButton()),
+              Stack(
+                alignment: Alignment.center,
+                children: [
+                  const Center(child: FollowMeButton()),
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: IconButton(
+                      icon: const Icon(
+                        Icons.translate,
+                        color: Colors.white38,
+                        size: 20,
+                      ),
+                      onPressed: () =>
+                          ref.read(languageProvider.notifier).toggle(),
+                      tooltip: isMl ? 'English' : 'മലയാളം',
+                    ),
+                  ),
+                ],
+              ),
               const Gap(16),
               Text(
                 isMl ? 'ട്രൂത്ത് ഓർ ഡെയർ' : 'Truth or Dare',
@@ -164,16 +182,28 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
               child: Row(
                 children: [
                   TextButton.icon(
-                    icon: const Icon(Icons.arrow_back_ios, size: 14, color: Colors.white38),
-                    label: Text(isMl ? 'മടങ്ങുക' : 'Back',
-                        style: const TextStyle(color: Colors.white38, fontSize: 12)),
+                    icon: const Icon(
+                      Icons.arrow_back_ios,
+                      size: 14,
+                      color: Colors.white38,
+                    ),
+                    label: Text(
+                      isMl ? 'മടങ്ങുക' : 'Back',
+                      style: const TextStyle(
+                        color: Colors.white38,
+                        fontSize: 12,
+                      ),
+                    ),
                     onPressed: () {
                       ref.read(truthOrDareMode_Provider.notifier).reset();
                     },
                   ),
                   const Spacer(),
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 6,
+                    ),
                     decoration: BoxDecoration(
                       color: color.withOpacity(0.15),
                       borderRadius: BorderRadius.circular(20),
@@ -190,6 +220,16 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                     ),
                   ),
                   const Spacer(),
+                  IconButton(
+                    icon: const Icon(
+                      Icons.translate,
+                      color: Colors.white38,
+                      size: 20,
+                    ),
+                    onPressed: () =>
+                        ref.read(languageProvider.notifier).toggle(),
+                    tooltip: isMl ? 'English' : 'മലയാളം',
+                  ),
                   // Switch mode button
                   TextButton(
                     onPressed: () async {
@@ -205,7 +245,10 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                       isTruth
                           ? (isMl ? 'ഡെയർ' : 'Dare')
                           : (isMl ? 'ട്രൂത്ത്' : 'Truth'),
-                      style: TextStyle(color: Colors.white.withOpacity(0.4), fontSize: 12),
+                      style: TextStyle(
+                        color: Colors.white.withOpacity(0.4),
+                        fontSize: 12,
+                      ),
                     ),
                   ),
                 ],
@@ -236,9 +279,13 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                           backgroundColor: color.withOpacity(0.2),
                           foregroundColor: color,
                           side: BorderSide(color: color.withOpacity(0.5)),
-                          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 24,
+                            vertical: 12,
+                          ),
                           shape: RoundedRectangleBorder(
-                              borderRadius: BorderRadius.circular(12)),
+                            borderRadius: BorderRadius.circular(12),
+                          ),
                         ),
                         child: Text(isMl ? 'മടങ്ങുക' : 'Back to Menu'),
                       ),
@@ -255,61 +302,68 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                     children: [
                       // Card
                       Container(
-                        width: double.infinity,
-                        padding: const EdgeInsets.all(32),
-                        decoration: BoxDecoration(
-                          color: const Color(0xFF18181B),
-                          borderRadius: BorderRadius.circular(24),
-                          border: Border.all(color: color.withOpacity(0.3), width: 1.5),
-                          boxShadow: [
-                            BoxShadow(
-                              color: color.withOpacity(0.1),
-                              blurRadius: 30,
-                              offset: const Offset(0, 10),
+                            width: double.infinity,
+                            padding: const EdgeInsets.all(32),
+                            decoration: BoxDecoration(
+                              color: const Color(0xFF18181B),
+                              borderRadius: BorderRadius.circular(24),
+                              border: Border.all(
+                                color: color.withOpacity(0.3),
+                                width: 1.5,
+                              ),
+                              boxShadow: [
+                                BoxShadow(
+                                  color: color.withOpacity(0.1),
+                                  blurRadius: 30,
+                                  offset: const Offset(0, 10),
+                                ),
+                              ],
                             ),
-                          ],
-                        ),
-                        child: Column(
-                          children: [
-                            // Show Malayalam primary if in ML mode and has translation
-                            if (isMl && session.current!.textMl != null) ...[
-                              Text(
-                                session.current!.textMl!,
-                                style: const TextStyle(
-                                  fontSize: 22,
-                                  height: 1.5,
-                                  fontWeight: FontWeight.w500,
-                                  color: Color(0xFFE4E4E7),
-                                  fontFamily: 'NotoSansMalayalam',
-                                ),
-                                textAlign: TextAlign.center,
-                              ),
-                              const Gap(16),
-                              Text(
-                                session.current!.text,
-                                style: TextStyle(
-                                  fontSize: 16,
-                                  height: 1.4,
-                                  color: Colors.white.withOpacity(0.7),
-                                  fontFamily: 'Inter',
-                                ),
-                                textAlign: TextAlign.center,
-                              ),
-                            ] else
-                              Text(
-                                session.current!.text,
-                                style: const TextStyle(
-                                  fontSize: 22,
-                                  height: 1.5,
-                                  fontWeight: FontWeight.w500,
-                                  color: Color(0xFFE4E4E7),
-                                  fontFamily: 'Inter',
-                                ),
-                                textAlign: TextAlign.center,
-                              ),
-                          ],
-                        ),
-                      ).animate().fadeIn(duration: 400.ms).scale(
+                            child: Column(
+                              children: [
+                                // Show Malayalam primary if in ML mode and has translation
+                                if (isMl &&
+                                    session.current!.textMl != null) ...[
+                                  Text(
+                                    session.current!.textMl!,
+                                    style: const TextStyle(
+                                      fontSize: 22,
+                                      height: 1.5,
+                                      fontWeight: FontWeight.w500,
+                                      color: Color(0xFFE4E4E7),
+                                      fontFamily: 'NotoSansMalayalam',
+                                    ),
+                                    textAlign: TextAlign.center,
+                                  ),
+                                  const Gap(16),
+                                  Text(
+                                    session.current!.text,
+                                    style: TextStyle(
+                                      fontSize: 16,
+                                      height: 1.4,
+                                      color: Colors.white.withOpacity(0.7),
+                                      fontFamily: 'Inter',
+                                    ),
+                                    textAlign: TextAlign.center,
+                                  ),
+                                ] else
+                                  Text(
+                                    session.current!.text,
+                                    style: const TextStyle(
+                                      fontSize: 22,
+                                      height: 1.5,
+                                      fontWeight: FontWeight.w500,
+                                      color: Color(0xFFE4E4E7),
+                                      fontFamily: 'Inter',
+                                    ),
+                                    textAlign: TextAlign.center,
+                                  ),
+                              ],
+                            ),
+                          )
+                          .animate()
+                          .fadeIn(duration: 400.ms)
+                          .scale(
                             begin: const Offset(0.95, 0.95),
                             end: const Offset(1.0, 1.0),
                           ),
@@ -322,17 +376,24 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                             child: OutlinedButton(
                               onPressed: () {
                                 if (isTruth) {
-                                  ref.read(truthSessionProvider.notifier).next();
+                                  ref
+                                      .read(truthSessionProvider.notifier)
+                                      .next();
                                 } else {
                                   ref.read(dareSessionProvider.notifier).next();
                                 }
                               },
                               style: OutlinedButton.styleFrom(
                                 foregroundColor: Colors.white38,
-                                side: const BorderSide(color: Color(0xFF27272A)),
-                                padding: const EdgeInsets.symmetric(vertical: 16),
+                                side: const BorderSide(
+                                  color: Color(0xFF27272A),
+                                ),
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: 16,
+                                ),
                                 shape: RoundedRectangleBorder(
-                                    borderRadius: BorderRadius.circular(12)),
+                                  borderRadius: BorderRadius.circular(12),
+                                ),
                               ),
                               child: Text(isMl ? 'സ്കിപ്പ്' : 'Skip'),
                             ),
@@ -344,7 +405,9 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                             child: ElevatedButton(
                               onPressed: () {
                                 if (isTruth) {
-                                  ref.read(truthSessionProvider.notifier).next();
+                                  ref
+                                      .read(truthSessionProvider.notifier)
+                                      .next();
                                 } else {
                                   ref.read(dareSessionProvider.notifier).next();
                                 }
@@ -352,13 +415,18 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: color,
                                 foregroundColor: Colors.white,
-                                padding: const EdgeInsets.symmetric(vertical: 16),
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: 16,
+                                ),
                                 shape: RoundedRectangleBorder(
-                                    borderRadius: BorderRadius.circular(12)),
+                                  borderRadius: BorderRadius.circular(12),
+                                ),
                               ),
                               child: Text(
                                 isMl ? 'പൂർത്തിയായി ✓' : 'Done ✓',
-                                style: const TextStyle(fontWeight: FontWeight.bold),
+                                style: const TextStyle(
+                                  fontWeight: FontWeight.bold,
+                                ),
                               ),
                             ),
                           ),
@@ -369,11 +437,7 @@ class _TruthOrDareScreenState extends ConsumerState<TruthOrDareScreen> {
                 ),
               )
             else
-              const Expanded(
-                child: Center(
-                  child: CircularProgressIndicator(),
-                ),
-              ),
+              const Expanded(child: Center(child: CircularProgressIndicator())),
           ],
         ),
       ),
