@@ -1,4 +1,4 @@
-package com.example.deep
+package com.deeppeep.party
 
 import io.flutter.embedding.android.FlutterActivity
 

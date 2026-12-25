@@ -1,0 +1,41 @@
+APP NAME (30 characters maximum)
+Deep Peep
+
+DEFAULT LANGUAGE
+English (United States)
+
+SHORT DESCRIPTION (80 characters maximum)
+Offline conversation games for friends, dates, and deeper connections
+
+FULL DESCRIPTION (4,000 characters maximum)
+Turn any gathering into a better conversation with Deep Peep. Pick a mood, choose a game, and explore questions that range from light and funny to honest and reflective.
+
+Four ways to play:
+• Deep Peep: Browse themed conversation questions. Pick a group vibe, save favorites, and hide questions you would rather skip.
+• Truth or Dare: Choose a prompt and see where the conversation goes.
+• Never Have I Ever: Discover shared stories and surprising experiences.
+• This or That: Make a choice and compare answers.
+
+Play together in person without creating an account. Questions are built into the app, so the games work offline. English and Malayalam are available in the app. Your favorites and preferences stay on your device.
+
+Some prompts are personal. Everyone can skip a question or dare that does not feel right.
+
+STORE SETTINGS
+App type: Game
+Category: Casual
+Tags: Party games; Minigames; Casual (select these if available in Manage tags)
+Price: Free
+Contains ads: No
+App access: All functionality is available without a login or special access.
+Target audience: Adults (18 and over). Do not select child age groups.
+Contact email: adeldevs87@gmail.com
+Website: https://github.com/shad-ct/deep-peep
+Privacy policy URL: https://shad-ct.github.io/deep-peep/ (after selecting privacy-policy /(root) in GitHub Pages and confirming it opens publicly)
+
+GRAPHIC ALT TEXT
+Icon: Deep Peep app icon.
+Feature graphic: Deep Peep title above dark conversation cards with subtle blue and red accents.
+Phone screenshot 1: Deep Peep home screen with conversation categories.
+Phone screenshot 2: Truth or Dare mode selection.
+Phone screenshot 3: Never Have I Ever game screen.
+Phone screenshot 4: This or That game screen.

@@ -163,6 +163,36 @@ class _StartScreenState extends ConsumerState<StartScreen> {
                         );
                       },
                     ),
+                    Center(
+                      child: TextButton(
+                        onPressed: () => showDialog<void>(
+                          context: context,
+                          builder: (context) => AlertDialog(
+                            title: const Text('Privacy policy'),
+                            content: const SingleChildScrollView(
+                              child: Text(
+                                'Deep Peep is an offline conversation game. '
+                                'It does not require an account and does not run ads or analytics.\n\n'
+                                'Favorites, hidden questions, and language choices are saved on your device. '
+                                'The developer does not receive this information. '
+                                'You can remove it by clearing app storage or uninstalling the app.\n\n'
+                                'If you choose Share, your device sends the selected question to the app you choose. '
+                                'That app handles the shared content under its own privacy policy. '
+                                'The Follow me link opens GitHub in your browser.\n\n'
+                                'Questions? Contact adeldevs87@gmail.com.',
+                              ),
+                            ),
+                            actions: [
+                              TextButton(
+                                onPressed: () => Navigator.pop(context),
+                                child: const Text('Close'),
+                              ),
+                            ],
+                          ),
+                        ),
+                        child: const Text('Privacy policy'),
+                      ),
+                    ),
                   ],
                 ),
               ),

@@ -3,6 +3,10 @@
 # Deep
 A high-quality, offline question game designed to provoke thought and conversation.
 
+## Google Play release
+
+The signed app bundle, store graphics, listing copy, privacy page, and publishing steps are in [play-store/README.md](play-store/README.md).
+
 ## Features
 - **Offline First**: No internet required. 
 - **Fluid Gestures**:

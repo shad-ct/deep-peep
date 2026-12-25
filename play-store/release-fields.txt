@@ -1,0 +1,18 @@
+PLAY CONSOLE → CREATE RELEASE
+
+Release name (internal; not visible to users):
+Deep Peep 1.0.0 (1)
+
+App bundle to upload:
+release/deep-peep-1.0.0+1.aab
+
+What's new in this release? (English, United States):
+<en-US>
+First release of Deep Peep. Play four offline conversation games, explore questions in English and Malayalam, and save your favorites.
+</en-US>
+
+Version name (already inside the AAB; do not type unless asked):
+1.0.0
+
+Version code (already inside the AAB; do not type unless asked):
+1
